@@ -206,7 +206,7 @@ li img {
     }
 }
 
-/*  ----- Main page ----- */
+/*  ----- Main page / Header ----- */
 
 .name-and-image {
     display: flex;
@@ -237,11 +237,61 @@ about-content h1 {
 about-content h2 {
     text-wrap: nowrap;
 }
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-items {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.resume-btn {
+    position: relative;
+    padding: 12px 24px;
+    border: none;
+    outline: none;
+    border-radius: 0.6rem;
+    font-weight: 600;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 140px;
+    background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 98%, rgba(83, 190, 130, 1) 100%, rgba(79, 179, 127, 1) 100%);
+    color: black;
+    position: relative;
+    overflow: hidden;
+}
+
+.resume-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.7s ease;
+}
+
+.resume-btn:hover::before {
+    left: 100%;
+}
+
 
 .hand {
     position: absolute;
     margin-left: 25%;
-    margin-top: 27rem;
+    margin-top: 22rem;
     font-size: 3rem;
     text-decoration: none;
     animation: bounce 1.8s infinite;
@@ -373,7 +423,7 @@ article:hover {
     text-wrap: nowrap;
     font-size: 0.55em;
     visibility: hidden;
-    opacity: 0;
+    opacity: 0.01;
     transition: opacity 0.2s;
 }
 
@@ -401,6 +451,16 @@ article:hover {
     background-image: url(/images/icoicons/external-link.ico);
     background-size: contain;
     filter: invert(100%);
+}
+button::after {
+    content: "";
+    position: absolute;
+    left: 85%;
+    width: 1rem;
+    margin-bottom: 1px;
+    aspect-ratio: 1;
+    background-image: url(/images/icoicons/external-link.ico);
+    background-size: contain;
 }
 
 #contacto a {
@@ -463,7 +523,7 @@ article:hover {
     text-align: center;
     text-wrap: nowrap;
     font-size: 0.55em;
-    opacity: 0;
+    opacity: 0.01;
     transition: opacity 0.2s, transform 0.2s;
     pointer-events: none;
 }

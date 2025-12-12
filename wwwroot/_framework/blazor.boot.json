@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "PortfolioMario",
   "resources": {
-    "hash": "sha256-MSnVRvAmttaJ7NEZPRgbd+VLT6gof1xD76S0Vjo55d4=",
+    "hash": "sha256-HAKOnVXKXkCblUjxuXM+oXHMsCvsM7TNdiJ88zywH74=",
     "fingerprinting": {
       "Microsoft.AspNetCore.Components.wbvun4nqk0.wasm": "Microsoft.AspNetCore.Components.wasm",
       "Microsoft.AspNetCore.Components.Web.tj799dhpve.wasm": "Microsoft.AspNetCore.Components.Web.wasm",
@@ -34,7 +34,7 @@
       "System.Text.Json.0jtr0sfoda.wasm": "System.Text.Json.wasm",
       "System.Text.RegularExpressions.k8ibga7wut.wasm": "System.Text.RegularExpressions.wasm",
       "System.Private.CoreLib.j5te5ogn4r.wasm": "System.Private.CoreLib.wasm",
-      "PortfolioMario.tkiqlrhyvr.wasm": "PortfolioMario.wasm",
+      "PortfolioMario.jz37anivwv.wasm": "PortfolioMario.wasm",
       "dotnet.js": "dotnet.js",
       "dotnet.native.noby4tlk4d.js": "dotnet.native.js",
       "dotnet.native.qe75a9vfqn.wasm": "dotnet.native.wasm",
@@ -91,7 +91,7 @@
       "System.Text.Encodings.Web.dvi1t3okep.wasm": "sha256-N0H/XiI7CqSVWRBwOAksJI9mQ1UaYSw6kuREMzV/aw8=",
       "System.Text.Json.0jtr0sfoda.wasm": "sha256-xFFFrcKvgZr/OD8aiMiD25hF5Oi+PyNR0+WyUDaBQhk=",
       "System.Text.RegularExpressions.k8ibga7wut.wasm": "sha256-7OYvLuFLvwbax++2u+uoDmoaX8o/Q8wcYJC92eP1YjA=",
-      "PortfolioMario.tkiqlrhyvr.wasm": "sha256-cw5Eeu+iVAm5HjxNwaVe+ETX4O4pp0eJlvJEiiJbSe8="
+      "PortfolioMario.jz37anivwv.wasm": "sha256-7/UeY6qCvikDI+JHJOuB8pk8InXLsNQ9XFWaklHp2fc="
     }
   },
   "cacheBootResources": true,

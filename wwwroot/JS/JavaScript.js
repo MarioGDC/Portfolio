@@ -56,3 +56,10 @@ function copyText() {
         });
 }
 
+function openResume() {
+    // La ruta es relativa a la carpeta raíz (wwwroot) de tu proyecto.
+    const pdfPath = '/documents/Mario_García_del_Castillo.pdf';
+
+    // Abre el archivo PDF en una nueva pestaña
+    window.open(pdfPath, '_blank');
+}

@@ -1,8 +1,8 @@
 self.assetsManifest = {
-  "version": "Olx96L9D",
+  "version": "WwuBbDqF",
   "assets": [
     {
-      "hash": "sha256-VzfRORlEjPm13zgNYZT2EkvR/MVq9UOboTPM3pe8qC0=",
+      "hash": "sha256-ZEc3kMNEuD2ziuY8IxoaPn8s9TJ+/MisBNgs0xI6toM=",
       "url": "JS/JavaScript.js"
     },
     {
@@ -66,8 +66,8 @@ self.assetsManifest = {
       "url": "_framework/Microsoft.JSInterop.WebAssembly.dnug9e66zg.wasm"
     },
     {
-      "hash": "sha256-cw5Eeu+iVAm5HjxNwaVe+ETX4O4pp0eJlvJEiiJbSe8=",
-      "url": "_framework/PortfolioMario.tkiqlrhyvr.wasm"
+      "hash": "sha256-7/UeY6qCvikDI+JHJOuB8pk8InXLsNQ9XFWaklHp2fc=",
+      "url": "_framework/PortfolioMario.jz37anivwv.wasm"
     },
     {
       "hash": "sha256-bYpAUsem9UO/bAFOz5KNsCnbnw3NPeYkPi8lAl3L+Zc=",
@@ -138,7 +138,7 @@ self.assetsManifest = {
       "url": "_framework/System.Text.RegularExpressions.k8ibga7wut.wasm"
     },
     {
-      "hash": "sha256-En1BzUP3qaTraF12J99iGts8GlMMpXF8iTv+VoTfLOI=",
+      "hash": "sha256-Gi6uGMpjsPVEZqxLAeCWik7FCeTgXrk7m453B8Blb5c=",
       "url": "_framework/blazor.boot.json"
     },
     {
@@ -174,16 +174,20 @@ self.assetsManifest = {
       "url": "_framework/icudt_no_CJK.lfu7j35m59.dat"
     },
     {
-      "hash": "sha256-LRg4fFQFe+4UOkakRoRstEVX8uk8eLhTTBeDu5SIcm0=",
+      "hash": "sha256-d2P/8BGKHA1YkGWkuNsfxhJwu75pi1jhuHIXEO4RtXk=",
       "url": "css/app.css"
     },
     {
-      "hash": "sha256-kRS6GYrXR//PR39NvsWuCPZ47AC+wimocrvJpWtN4Xc=",
+      "hash": "sha256-m5C2wOZoCQ32vQE352MB94fjBR3Q/lzwS403anl+RW8=",
       "url": "css/app.min.css"
     },
     {
-      "hash": "sha256-P5Su8CYZcib3F8BV2YYzYx0wwwk4Y3SKHxBRirnHE5g=",
+      "hash": "sha256-j/a4RDRaiV2d5twYvtgXs1xeIbylMCVQvzs40kPA9eE=",
       "url": "css/app.scss"
+    },
+    {
+      "hash": "sha256-DN44N61WMu9qgjLvqjk6jChAvMq4/QJHNqaqYr055cU=",
+      "url": "documents/Mario_García_del_Castillo.pdf"
     },
     {
       "hash": "sha256-4mWsDy3aHl36ZbGt8zByK7Pvd4kRUoNgTYzRnwmPHwg=",
